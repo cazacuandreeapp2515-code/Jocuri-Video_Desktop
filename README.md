@@ -11,10 +11,9 @@ Aplicația desktop Jocuri-Video_Desktop este o platformă de distribuție digita
 ## Structura proiectului
 Jocuri-Video_Desktop/
 │
-├── docs/                 # Documentație, capturi de ecran și diagrame
-├── src/                  # Codul sursă al aplicației desktop
-├── assets/               # Imagini, iconițe și resurse vizuale
+├── docs/[Studiu Individual.docx](https://github.com/user-attachments/files/35645577/Studiu.Individual.docx) # Documentație, capturi de ecran și diagrame
+├── assets/<img width="1254" height="1254" alt="viber_image_2026-12-01_00-15-49-053" src="https://github.com/user-attachments/assets/4604c10a-b973-4977-bf50-c9ce0f792da7" /># Imagini, iconițe și resurse vizuale
 └── README.md             # Documentația principală a proiectului
 ## Prototipul Figma
 Puteți vizualiza prototipul interactiv și designul aplicației accesând link-ul de mai jos:
-👉 [Link către prototipul Figma]
+👉 [Link către prototipul Figma]https://www.figma.com/design/B6i3cBeJbkF0TZvaZlJyiG/Jocuri-Video?m=auto&t=iqeSTeyYldx0uw3U-1
